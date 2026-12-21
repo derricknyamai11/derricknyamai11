@@ -11,6 +11,17 @@ I’m building reusable software for African businesses that need their existing
 ### Retail ordering · Prototype in development
 A jacket can be on the shelf and already promised to an online buyer. I’m working on the rules that separate physical stock from available stock. Local checks with sample orders covered stock reservations and repeated checkout requests. My next question is how a shop should recover from an expired hold while a buyer is still on the way.
 
+**Stock example** · One jacket, two buyers. Here’s the rule I test using sample orders.
+
+| Event | On the shelf | Held for pickup | Available to sell |
+| --- | ---: | ---: | ---: |
+| Shop opens | 1 | 0 | 1 |
+| Online buyer reserves it | 1 | 1 | 0 |
+| A second buyer tries to buy it | 1 | 1 | 0 |
+| The hold expires | 1 | 0 | 1 |
+
+[Explore portfolio projects](https://portfolio.nyamainexus.com/#projects)
+
 ### Document search · Under evaluation
 When someone asks when an agreement renews, they need to see the clause behind the answer. I worked on search navigation and document review. The workflow uses rules for classification. To evaluate AI-assisted extraction, I’d include agreements with no renewal clause and check whether the system invents a date.
 
